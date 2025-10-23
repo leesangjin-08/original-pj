@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+C:\Users\3031439\Desktop\IT研修\60._Java基礎研修\ShohinMasterMainte01\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2721622445.index
+1807690777.index
+2374275874.index
+3597145710.index
+3764286540.index
+2240967049.index
